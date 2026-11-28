@@ -68,6 +68,13 @@ npm run build     # gera a versão de produção em dist/
 npm run preview   # serve a versão de produção localmente
 ```
 
+## Publicação
+
+O workflow `.github/workflows/pages.yml` roda os testes, gera o build e publica no GitHub
+Pages a cada push na `main`. Em Settings > Pages, a fonte deve ser **GitHub Actions**, e a
+URL e a chave publishable do Supabase ficam em Settings > Secrets and variables > Actions >
+Variables, com os nomes `VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY`.
+
 ## Estrutura
 
 ```
