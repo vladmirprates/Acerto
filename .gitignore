@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# material da disciplina, fica só na máquina local
+Regras/
+
+# artigo com nome e RA dos autores, entregue à parte
+Artigo/
