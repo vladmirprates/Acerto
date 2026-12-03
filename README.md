@@ -1,4 +1,5 @@
 # Acerto
+https://vladmirprates.github.io/Acerto
 
 Aplicação web para dividir as despesas de uma casa compartilhada, seja uma república ou
 uma casa de família. Cada morador registra o que pagou e o sistema calcula
